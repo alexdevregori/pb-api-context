@@ -1,5 +1,11 @@
 # Productboard API Spec Changelog
 
+## 2026-11-02
+
+### `entities.yaml`
+- `GET /entities/{id}`: response codes added: 308
+- `GET /entities/{id}/relationships`: response codes added: 308
+
 ## 2026-10-09
 
 ### `entities.yaml`
