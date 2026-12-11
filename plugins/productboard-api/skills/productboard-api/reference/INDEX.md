@@ -2,7 +2,7 @@
 
 High-level map of endpoints across all spec files. Use this to decide which spec file to load before generating code.
 
-_Last generated: 2026-11-02_
+_Last generated: 2026-12-11_
 
 ## `analytics.yaml` — Analytics
 
@@ -72,6 +72,16 @@ Productboard API v2 for managing notes and their relationships to other entities
 - `GET, POST` /notes/{id}/relationships
 - `PUT` /notes/{id}/relationships/customer
 - `DELETE` /notes/{id}/relationships/{targetType}/{targetId}
+
+## `pbfm.yaml` — Documents (PBFM)
+
+Read and replace Productboard documents in Productboard Flavored Markdown (PBFM).
+
+**Endpoints (3):**
+
+- `POST` /documents/mention-targets/search
+- `GET` /documents/{documentId}
+- `PUT` /documents/{documentId}/content
 
 ## `plugin-integrations.yaml` — Plugin Integrations
 

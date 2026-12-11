@@ -1,5 +1,10 @@
 # Productboard API Spec Changelog
 
+## 2026-12-11
+
+### New spec files
+- `pbfm.yaml`
+
 ## 2026-11-02
 
 ### `entities.yaml`
