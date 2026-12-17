@@ -1,5 +1,11 @@
 # Productboard API Spec Changelog
 
+## 2026-12-17
+
+### `plugin-integrations.yaml`
+- `GET /plugin-integrations/{integrationId}/connections/{entityId}`: response codes added: 308, 503
+- Schemas added: UUID, ResourceLinks
+
 ## 2026-12-11
 
 ### New spec files
